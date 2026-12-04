@@ -19,7 +19,6 @@ linters:
           - varnamelen
           - depguard
           - goconst
-          - varnamelen
       - path: thresholds.go
         linters:
           - mnd
